@@ -1,0 +1,5 @@
+{
+  "V001": {"file": "consult_01.txt", "advised": ["LAB-CBC", "LAB-DENGUE", "MED-PCM650", "MED-ORS"]},
+  "V002": {"file": "consult_02.txt", "advised": ["MED-MET500", "LAB-HBA1C", "LAB-LIPID", "MED-AML5", "LAB-TSH"]},
+  "V003": {"file": "consult_03.txt", "advised": ["MED-PAN40", "RAD-USG", "LAB-LFT"]}
+}

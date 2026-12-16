@@ -1,0 +1,7 @@
+Patient: Sir, sugar ki report dikhane aaya hoon. Metformin le raha hoon 500 wali.
+Doctor: Fasting sugar pichhle mahine 160 tha, report normal nahi hai. Metformin 500 mg continue rakhiye, 1-0-1.
+Doctor: HbA1c aur lipid profile karwa lena, teen mahine ho gaye.
+Doctor: BP bhi thoda high hai. Amlodipine 5 mg shuru kar rahe hain, raat ko ek.
+Patient: Doctor, thyroid bhi check karwa loon? Mummy ko hai.
+Doctor: Haan, TSH bhi karwa lijiye, ek saath ho jayega.
+Doctor: ECG pehle karwaya tha na, woh normal tha, dobara zarurat nahi.

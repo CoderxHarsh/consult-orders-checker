@@ -1,0 +1,7 @@
+Patient: Doctor, pet mein jalan rehti hai, khaane ke baad acidity hoti hai.
+Doctor: Kab se? Tez dard toh nahi?
+Patient: Do hafte se. Dard nahi, bas jalan.
+Doctor: Pantoprazole 40 mg subah khaali pet le lijiye, do hafte tak.
+Doctor: Ultrasound abdomen karwa lo ek baar, gallbladder dekh lete hain.
+Doctor: LFT bhi karwa lijiye.
+Doctor: Cetirizine jo pehle le rahe the woh band kar do, zarurat nahi.

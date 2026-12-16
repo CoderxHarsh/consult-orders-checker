@@ -1,0 +1,9 @@
+Patient: Doctor sahab, teen din se bukhar hai aur body pain bhi bahut hai.
+Doctor: Bukhar kitna ja raha hai? Thermometer se check kiya?
+Patient: Haan, kal raat 102 tha. Thoda khansi bhi hai.
+Doctor: Theek hai. Dengue ka season chal raha hai, toh CBC aur dengue NS1 aaj hi karwa lijiye.
+Doctor: Chest X-ray ki abhi zarurat nahi, khansi halki hai.
+Doctor: Dolo 650 le lijiye, din mein teen baar, khaane ke baad.
+Doctor: Aur ORS piyo, paani zyada lena hai.
+Patient: Antibiotic nahi denge?
+Doctor: Nahi, abhi antibiotic mat lo. Report aane ke baad dekhenge.

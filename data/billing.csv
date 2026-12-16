@@ -1,0 +1,8 @@
+visit_id,item_code,item_name,amount
+V001,LAB-CBC,Complete Blood Count,350
+V001,MED-PCM650,Paracetamol 650,30
+V002,LAB-HBA1C,HbA1c,550
+V002,LAB-LIPID,Lipid Profile,600
+V002,MED-MET500,Metformin 500,90
+V002,LAB-KFT,Kidney Function Test,700
+V003,MED-PAN40,Pantoprazole 40,120
